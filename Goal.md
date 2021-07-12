@@ -1,0 +1,1 @@
+To create a library for processing crpg/ttrpg style algorithms.
